@@ -114,6 +114,10 @@ try:
     '-Xmx'+str(settings['ram'])+'M',
     '-XX:+UseG1GC',
     '-XX:+ParallelRefProcEnabled',
+    '-XX:+UseStringDeduplication',
+    '-XX:G1PeriodicGCInterval=60000',
+    '-XX:G1PeriodicGCSystemLoadThreshold=0',
+    '-XX:+G1PeriodicGCInvokesConcurrent',
     '-Dfile.encoding=UTF-8',
     '-Deldoria.hwid='+hwid,
     '-Deldoria.site.url=https://eldoria.pro'

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Eldoria TechnoMagic",
-  "packVersion": "0.1.21",
+  "packVersion": "0.1.22",
   "release": "0.1-playtest",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -9,7 +9,7 @@
   "versionId": "neoforge-21.1.265",
   "repository": "https://github.com/lolihax1/Eldoria-Client",
   "rawBaseUrl": "https://raw.githubusercontent.com/lolihax1/Eldoria-Client/main/",
-  "updatedAt": "2026-11-23T16:47:14.683943+00:00",
+  "updatedAt": "2026-11-30T15:24:12.557632+00:00",
   "modsCount": 64,
   "filesCount": 302,
   "files": [
@@ -1029,8 +1029,8 @@
     },
     {
       "path": "config/ferritecore-mixin.toml",
-      "size": 1603,
-      "sha512": "8424c53a4203d2b4389697493b2e0240ed42f15ff20fc9a73ad771802013669090d2e89db9881ad421d70e585f33f8e48f89802a140cd3c8ef28468b7c9ea054",
+      "size": 1602,
+      "sha512": "01a1d0edc2cc2ef3ca539155bb9ace2153edd57e2d7a13389c0d47aa8a5b82d5f2986b7a05a77130a4e7aa50e983afdc6cae59bcebef9023a85970717ffe4457",
       "mode": "always"
     },
     {
@@ -1683,8 +1683,8 @@
     },
     {
       "path": "launcher/electron-bridge.py",
-      "size": 6482,
-      "sha512": "640dbc2e0d25910b61f1ecb75463c7e6cf0a3b22620879ac50819e8a87f4f420282206c007e92f71d87e09999f7ecaab84a712704e585d11d5cd025df36b827d",
+      "size": 6642,
+      "sha512": "da3a481213fdb7bcb741c85283236b923c0b85da94e69e1ba4f7f7ee1de9fb489c4066f9a5447c41b1743c83248d278937dcfa36334e938fed04040c621eb072",
       "mode": "always"
     },
     {
@@ -1720,7 +1720,7 @@
     {
       "path": "pack-info.json",
       "size": 158,
-      "sha512": "4c13748d152c2004cf22baa6454fc6159449e161e7f942e1741fc244d3438c83cb03dafab0ab60f8e102cf56fc29ad80bcae873b78e53f7704730b7d13aff7da",
+      "sha512": "a8b0e83c9a016f8300086a93ce05a81549aef1a39e25fdcc0b040a2597e0c58408af69f31f8f568570c3296c3f875764055f818571adf5525bdfb582e9c94e42",
       "mode": "always"
     },
     {
