@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Eldoria TechnoMagic",
-  "packVersion": "0.1.22",
+  "packVersion": "0.1.23",
   "release": "0.1-playtest",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -9,9 +9,9 @@
   "versionId": "neoforge-21.1.265",
   "repository": "https://github.com/lolihax1/Eldoria-Client",
   "rawBaseUrl": "https://raw.githubusercontent.com/lolihax1/Eldoria-Client/main/",
-  "updatedAt": "2026-11-30T15:24:12.557632+00:00",
+  "updatedAt": "2026-11-30T17:13:11.658512+00:00",
   "modsCount": 64,
-  "filesCount": 302,
+  "filesCount": 303,
   "files": [
     {
       "path": "config/Mekanism/client.toml",
@@ -1071,38 +1071,44 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/final.snbt",
-      "size": 2566,
-      "sha512": "250cf4edca9ad52faf94b656fa2920559813099a890a8865ec8c19c54116eaab7705e5bbb5f306207ea86f95ce854218fc9e6759ff01854f4e2f1ee9373cc201",
+      "size": 2357,
+      "sha512": "1c39c512c215adf92c005bdba7cd91ddaac301e832408bcdc4386af0ea4b46874994568f6dac131c7951514c533b410c6ba8ce77658a8fd90149a7762946c124",
       "mode": "always"
     },
     {
       "path": "config/ftbquests/quests/chapters/industry.snbt",
-      "size": 2560,
-      "sha512": "49f47314dc94100bca7b987d33a26207e381ad0b4c7dc6176546873d8c559f0b94df2f4925000b796097c276200014c32f7fb8e1661d6ba7f3d5f9f7dc58e464",
+      "size": 2350,
+      "sha512": "a7aa7593b1550052cbd5054fd4e67dcfbd912e624d427627357c953c2e09760e9aa26123ac636917ec7a98f29e48523f9d92b0313b7e51871b526f2a07d48de2",
       "mode": "always"
     },
     {
       "path": "config/ftbquests/quests/chapters/magic.snbt",
-      "size": 2617,
-      "sha512": "dff74163cf0da2deb7c343e98cfad5b73a0df29aaf675487261e02f4d6750f8031afbcd5b1850bda869bf4cf5f70396e2b896da2bc7f4c98c5580335b31fab83",
+      "size": 2408,
+      "sha512": "34cfb071949d6f1d1a64f9ab3407dbe432496de1823340fe803f2290374c2745bde9bccc3ed2868b1febc7c821c9030fd2b307280c4cb33702fa2eb958c191dd",
       "mode": "always"
     },
     {
       "path": "config/ftbquests/quests/chapters/network.snbt",
-      "size": 2573,
-      "sha512": "f1e10397e287b6dff43ab91009c7b490e7c345de18ae0304c8c1cb5ca8efa210697368dec7ba63f79afe1f4c0c695d48ef6cfb080d0c5c8c79a979580bfc7655",
+      "size": 2343,
+      "sha512": "b643af41cf704cd83af005d6c7e044f69b444b0af990a9dcc7124a53eaa3d8b193fa58d6153f0ec30efd51952d816f37b1597fe5719eb393d4bd7c4e3f4c062c",
       "mode": "always"
     },
     {
       "path": "config/ftbquests/quests/chapters/start.snbt",
-      "size": 2457,
-      "sha512": "ac389c57512d9bee34b3b8fd087fcb6267db5378e6ef2e8aad5b58ff4efe05a412a1f30001658c12781759e76b49957b113d0e6ec3316611c3160fdfdd8020fa",
+      "size": 2244,
+      "sha512": "fa4ab8dbcdf0f693c7952b1d2b8fac3226567ba344ac6f6155c8b90b379a1e864ad0edc64fd13afee25576a1ae6afc2cd0b263b127d069e766758be88f463c90",
       "mode": "always"
     },
     {
+      "path": "config/ftbquests/quests/chapters/winter_2027.snbt",
+      "mode": "always",
+      "size": 12691,
+      "sha512": "dd97510e93ad7bcef8ebf6c84834595b9a089b796f97ce1d125f49b1ca8b38f4df2df487f0676945ca9f63db60d373661fcfca9948ab14ec7a9830784c55e8ad"
+    },
+    {
       "path": "config/ftbquests/quests/chapters/worlds.snbt",
-      "size": 2499,
-      "sha512": "182642c7054ef0a7ac1f570aaa057c728c8e686305cb6a550d30c72d9be2d345316ef295cab0b158053c393c8b663c736de3d8157ea0de81b50a55133238f13e",
+      "size": 2300,
+      "sha512": "adf349c5a08f36ea9598d3904455a9458b9ec2515ec75ef9d745fb16a4912d35688ffc0f63d4d65c0f672f06f5d7e86f4fa81e8edd0b1076605ab1dfb425e8a7",
       "mode": "always"
     },
     {
@@ -1113,15 +1119,21 @@
     },
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
-      "size": 10870,
-      "sha512": "ed7e8987a149392bbe065977a675da77cd047788a407bfa9bc6a20f0d4748efacba0a1a161d8c80b4dad679e2551bbc848fb60034e3ba292c96bcebd08616318",
+      "size": 15308,
+      "sha512": "7d7e1790096a1d492786a12a967f7bd590281c9a309e07a6c8e1a7236b60565d62ea63b89173d0cfbe8ad301c1f1e49e745aa8fac48b4e4186462ed2134101fd",
       "mode": "always"
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-      "size": 10870,
-      "sha512": "ed7e8987a149392bbe065977a675da77cd047788a407bfa9bc6a20f0d4748efacba0a1a161d8c80b4dad679e2551bbc848fb60034e3ba292c96bcebd08616318",
+      "size": 17803,
+      "sha512": "117efb66566be6821efce8818d804a03689b5c38461cbeebe84d7eb85397cc63e2f2c824e250a43b7d78e5a02af336dd3ed33311b6f799e34de7c567e6e06ee3",
       "mode": "always"
+    },
+    {
+      "path": "config/ftbquests/quests/lang/uk_ua.snbt",
+      "mode": "always",
+      "size": 16994,
+      "sha512": "f9a293a2c0bd20e7a7591c99c2882d071f318303da839f74f388c369d78c7676b071c867351f0a46797609602bc3fdb7e46b3885b0a3c085ab0f05a03c8f35e3"
     },
     {
       "path": "config/ftbteams-server.snbt",
@@ -1158,6 +1170,12 @@
       "size": 118045,
       "sha512": "e6d82b8fa679aeba8d3dff7c9ddf2f71ba845c44cd21ec5ddbefcb5a37fc130d0f47f1ee61dfac240b15fba239b7cb7a886e96121ee7513ddc60a405d9889962",
       "mode": "always"
+    },
+    {
+      "path": "config/iris.properties",
+      "size": 85,
+      "sha512": "a23870815da3b2f1d74193bcfdf158e6d2a5322958738d24031d7469fa6a22403d249fb61eb31b966b432cb29802f98fc3881f86fe2842c82db1b6b7c9f2d675",
+      "mode": "missing"
     },
     {
       "path": "config/irons_spellbooks-client.toml",
@@ -1478,6 +1496,24 @@
       "mode": "always"
     },
     {
+      "path": "kubejs/assets/eldoria/lang/en_us.json",
+      "mode": "always",
+      "size": 1958,
+      "sha512": "2f032a2b9d6a5b3839164fd302b75051f9e2de8001d0bfb9680793751513394cf894c341b904f1d3b92b782850ece17b65d8c93f7657d62cc84ab7c84183697d"
+    },
+    {
+      "path": "kubejs/assets/eldoria/lang/ru_ru.json",
+      "mode": "always",
+      "size": 2740,
+      "sha512": "edf304c07306414e7b800c7ab96411b355d7ae34a2a57fd33ddd0aeac37925a694859c69f4428592d71b924be5ff76989b987ad5c7d104182e2ae6748a136a87"
+    },
+    {
+      "path": "kubejs/assets/eldoria/lang/uk_ua.json",
+      "mode": "always",
+      "size": 2777,
+      "sha512": "38aff337577d8fa4189416b2c57d18f177c74e4a04670828554a07188a37a98412af169b370b051da7f56d6e1e2b86803766b9d7416416da21561c5d1011b456"
+    },
+    {
       "path": "kubejs/assets/eldoria/sounds.json",
       "size": 139,
       "sha512": "a921fb8182470faf686bb6de058618d82adb99a262bdc0aaf6afeb0347911202008a13df539458e4fb678c5c193030c408b8c742b009a3787558a50b99f96bf4",
@@ -1487,6 +1523,12 @@
       "path": "kubejs/assets/eldoria/sounds/npc/santa/welcome.ogg",
       "size": 158423,
       "sha512": "ad9165897e660a1f38f9973a25dbec7f05d899d48603745b733d01d162e88326ce3edecf9d69172a670ec7a22a6470f4459ad0357c079c4b8c5ec3bc14a07091",
+      "mode": "always"
+    },
+    {
+      "path": "kubejs/assets/eldoria/textures/entity/croupier.png",
+      "size": 2281,
+      "sha512": "7e7afac3e25962cb99712c3cd569ede31c4b6d523bc1454496498102e428cf5825bbf0997afadaee5edd21d08cc47ba901902fabb40e2aedf667643d23ad9467",
       "mode": "always"
     },
     {
@@ -1512,6 +1554,48 @@
       "size": 8304,
       "sha512": "58e39cfb19990a42671c95f9e87f79b49be4b1ba1d329aa6f54508fbb2dd8262079a3c214a87d6db38d3fe97ea718f72c7e43db137f787ee90d5c3ca32c64baf",
       "mode": "always"
+    },
+    {
+      "path": "kubejs/assets/ftbessentials/lang/uk_ua.json",
+      "mode": "always",
+      "size": 8517,
+      "sha512": "8927d3a7630457843360ba7552145602c1723a795e55ee9ec68a1af6becc7a0c5e6b0023676f2b3be7d25cda691b90b835b87b7187c1a7cadaeca92cab23aa44"
+    },
+    {
+      "path": "kubejs/assets/kubejs/lang/en_us.json",
+      "mode": "always",
+      "size": 246,
+      "sha512": "3f082425b4b5f85d8fc3986a9c2915edfdaee105ca159c5446b5075fad3f5ac8bb243f7dec0bd1cd835bf3497b2beb2e22c8a61f42814d3606c15c9aa892145c"
+    },
+    {
+      "path": "kubejs/assets/kubejs/lang/ru_ru.json",
+      "mode": "always",
+      "size": 316,
+      "sha512": "977889f3e839bfcf3bbed47032ecec67be887f6da5ccb1982e873b383d297c51093c4e8822179685d5cabd55a349d088ff43231b204e3d51410b5c68c959c882"
+    },
+    {
+      "path": "kubejs/assets/kubejs/lang/uk_ua.json",
+      "mode": "always",
+      "size": 310,
+      "sha512": "1602005c4b260d6daac18105e53631a3965794d230b4c0462e1abe14da6abb1e8bc11fa23924e9a21dee9e907b63c21760fc6c9e9bd3a56d41e1197838b0790b"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/chest/normal.png",
+      "mode": "always",
+      "size": 1364,
+      "sha512": "7e6491177c5a869f9973c6d9a71177b66c79cdeff94448d48cc413ee7306a2521a16f596841a0fb6ba3e223152a049b01cc30bd4231d31314723089bcfef9b8d"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/chest/normal_left.png",
+      "mode": "always",
+      "size": 1093,
+      "sha512": "42bfec497ad4d8eb9d20b3744ef7e5e1580e111c5c02830610fbff2a5ea2c4991c8a37cd545cdcbadfedcf07f30793511fbf950ec0b9df23ab708e08d07a8f88"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/entity/chest/normal_right.png",
+      "mode": "always",
+      "size": 1074,
+      "sha512": "c11f3327462e30fd16a65cbb39636aae29dc7e9d4759c8fff5aef9b5b27d0d02f08fcf8562b79b5e8f3e134d7468a22f93b2a6bd3ce52705d1f38e41a74c857e"
     },
     {
       "path": "kubejs/client_scripts/main.js",
@@ -1706,9 +1790,21 @@
       "mode": "always"
     },
     {
+      "path": "mods/decorationx_christmas-1.1.1-neoforge-1.21.1.jar",
+      "size": 4179228,
+      "sha512": "05a45e0855e102420af50f1418ffc2652f9011554eaaecac622cbbf7b6b2e309e0241c81490119da7844787a44ab03a1707506cefd69ad8f63a294ea8638248c",
+      "mode": "always"
+    },
+    {
       "path": "mods/eldoria-client-ui-1.0.1-neoforge-1.21.1.jar",
       "size": 4801,
       "sha512": "e4db6d53d397ec85d871583649dbdbf3d4b47c5f235d7628a7e7847e938fe8114a1096c5432b64c12b2aa3cbce6ad8b9ea3791795e0769d91a8a81a82954e90a",
+      "mode": "always"
+    },
+    {
+      "path": "mods/eldoria-cosmetics-1.0.0-neoforge-1.21.1.jar",
+      "size": 4322007,
+      "sha512": "5af0b01d897eb2b4b352c09d9ce8b66bfa3265d5fbea6e98a13229f7593a70eb090bdceeb549dd25e82ed7b78884c4c6fe17fe7c754778aadb09dcfeb08c70b5",
       "mode": "always"
     },
     {
@@ -1718,46 +1814,10 @@
       "mode": "always"
     },
     {
-      "path": "pack-info.json",
-      "size": 158,
-      "sha512": "a8b0e83c9a016f8300086a93ce05a81549aef1a39e25fdcc0b040a2597e0c58408af69f31f8f568570c3296c3f875764055f818571adf5525bdfb582e9c94e42",
-      "mode": "always"
-    },
-    {
-      "path": "mods/decorationx_christmas-1.1.1-neoforge-1.21.1.jar",
-      "size": 4179228,
-      "sha512": "05a45e0855e102420af50f1418ffc2652f9011554eaaecac622cbbf7b6b2e309e0241c81490119da7844787a44ab03a1707506cefd69ad8f63a294ea8638248c",
-      "mode": "always"
-    },
-    {
-      "path": "kubejs/assets/minecraft/textures/entity/chest/normal.png",
-      "mode": "always",
-      "size": 1364,
-      "sha512": "7e6491177c5a869f9973c6d9a71177b66c79cdeff94448d48cc413ee7306a2521a16f596841a0fb6ba3e223152a049b01cc30bd4231d31314723089bcfef9b8d"
-    },
-    {
-      "path": "kubejs/assets/minecraft/textures/entity/chest/normal_left.png",
-      "mode": "always",
-      "size": 1093,
-      "sha512": "42bfec497ad4d8eb9d20b3744ef7e5e1580e111c5c02830610fbff2a5ea2c4991c8a37cd545cdcbadfedcf07f30793511fbf950ec0b9df23ab708e08d07a8f88"
-    },
-    {
-      "path": "kubejs/assets/minecraft/textures/entity/chest/normal_right.png",
-      "mode": "always",
-      "size": 1074,
-      "sha512": "c11f3327462e30fd16a65cbb39636aae29dc7e9d4759c8fff5aef9b5b27d0d02f08fcf8562b79b5e8f3e134d7468a22f93b2a6bd3ce52705d1f38e41a74c857e"
-    },
-    {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "size": 2540723,
       "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
       "mode": "always"
-    },
-    {
-      "path": "config/iris.properties",
-      "size": 85,
-      "sha512": "a23870815da3b2f1d74193bcfdf158e6d2a5322958738d24031d7469fa6a22403d249fb61eb31b966b432cb29802f98fc3881f86fe2842c82db1b6b7c9f2d675",
-      "mode": "missing"
     },
     {
       "path": "mods/minevegas-casino-neoforge-1.21.1-1.1.2.jar",
@@ -1766,63 +1826,9 @@
       "mode": "always"
     },
     {
-      "path": "kubejs/assets/eldoria/lang/en_us.json",
-      "mode": "always",
-      "size": 1958,
-      "sha512": "2f032a2b9d6a5b3839164fd302b75051f9e2de8001d0bfb9680793751513394cf894c341b904f1d3b92b782850ece17b65d8c93f7657d62cc84ab7c84183697d"
-    },
-    {
-      "path": "kubejs/assets/eldoria/lang/ru_ru.json",
-      "mode": "always",
-      "size": 2740,
-      "sha512": "edf304c07306414e7b800c7ab96411b355d7ae34a2a57fd33ddd0aeac37925a694859c69f4428592d71b924be5ff76989b987ad5c7d104182e2ae6748a136a87"
-    },
-    {
-      "path": "kubejs/assets/eldoria/lang/uk_ua.json",
-      "mode": "always",
-      "size": 2777,
-      "sha512": "38aff337577d8fa4189416b2c57d18f177c74e4a04670828554a07188a37a98412af169b370b051da7f56d6e1e2b86803766b9d7416416da21561c5d1011b456"
-    },
-    {
-      "path": "kubejs/assets/eldoria/textures/entity/croupier.png",
-      "size": 2281,
-      "sha512": "7e7afac3e25962cb99712c3cd569ede31c4b6d523bc1454496498102e428cf5825bbf0997afadaee5edd21d08cc47ba901902fabb40e2aedf667643d23ad9467",
-      "mode": "always"
-    },
-    {
-      "path": "kubejs/assets/kubejs/lang/en_us.json",
-      "mode": "always",
-      "size": 246,
-      "sha512": "3f082425b4b5f85d8fc3986a9c2915edfdaee105ca159c5446b5075fad3f5ac8bb243f7dec0bd1cd835bf3497b2beb2e22c8a61f42814d3606c15c9aa892145c"
-    },
-    {
-      "path": "kubejs/assets/kubejs/lang/ru_ru.json",
-      "mode": "always",
-      "size": 316,
-      "sha512": "977889f3e839bfcf3bbed47032ecec67be887f6da5ccb1982e873b383d297c51093c4e8822179685d5cabd55a349d088ff43231b204e3d51410b5c68c959c882"
-    },
-    {
-      "path": "kubejs/assets/kubejs/lang/uk_ua.json",
-      "mode": "always",
-      "size": 310,
-      "sha512": "1602005c4b260d6daac18105e53631a3965794d230b4c0462e1abe14da6abb1e8bc11fa23924e9a21dee9e907b63c21760fc6c9e9bd3a56d41e1197838b0790b"
-    },
-    {
-      "path": "config/ftbquests/quests/lang/uk_ua.snbt",
-      "mode": "always",
-      "size": 10623,
-      "sha512": "2903597023bcaa24bcd88124bf5a6e789f22ba71dfe4988c17c2c9aada33ed8c71657975831cd068a96f67106a4f72c709b20f7c23f3031f0f2adbda1399e246"
-    },
-    {
-      "path": "kubejs/assets/ftbessentials/lang/uk_ua.json",
-      "mode": "always",
-      "size": 8517,
-      "sha512": "8927d3a7630457843360ba7552145602c1723a795e55ee9ec68a1af6becc7a0c5e6b0023676f2b3be7d25cda691b90b835b87b7187c1a7cadaeca92cab23aa44"
-    },
-    {
-      "path": "mods/eldoria-cosmetics-1.0.0-neoforge-1.21.1.jar",
-      "size": 4322007,
-      "sha512": "5af0b01d897eb2b4b352c09d9ce8b66bfa3265d5fbea6e98a13229f7593a70eb090bdceeb549dd25e82ed7b78884c4c6fe17fe7c754778aadb09dcfeb08c70b5",
+      "path": "pack-info.json",
+      "size": 158,
+      "sha512": "97a7127f351cd969a8e9cbdcbe2ab2d32a0b35d61f6d320a93dc0eb3c108ed14ae110b3889d872a7434b50fbf3e09e47077b467bf0bd2c01060aeb5933531d4f",
       "mode": "always"
     }
   ],

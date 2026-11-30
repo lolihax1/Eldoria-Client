@@ -1,0 +1,674 @@
+{
+	"id": "6103298909B0E094"
+	"filename": "winter_2027"
+	"group": ""
+	"order_index": -1
+	"icon": "minecraft:spruce_sapling"
+	"quests": [{
+		"id": "54463B8A30902630"
+		"dependencies": []
+		"x": 0.0
+		"y": 0.0
+		"tasks": [{
+			"type": "checkmark"
+			"id": "64AE80B61101AFD3"
+		}]
+		"rewards": [{
+			"id": "420CEC0D8B9D204E"
+			"type": "item"
+			"count": 1
+			"item": {
+				"id": "minecraft:compass"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "16095A37207C7C65"
+		"dependencies": ["54463B8A30902630"]
+		"x": 2.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:snow_block"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "6BA373F7080DC89A"
+		}]
+		"rewards": [{
+			"id": "29DA7279F9DD7F48"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "minecraft:lantern"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "4B3115CBD6A8DE17"
+		"dependencies": ["16095A37207C7C65"]
+		"x": 4.0
+		"y": -4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:spruce_log"
+				"count": 1
+			}
+			"count": 32
+			"consume_items": true
+			"id": "2DD6FCB5C8438D6C"
+		}]
+		"rewards": [{
+			"id": "7FC5D36DC550E66A"
+			"type": "item"
+			"count": 24
+			"item": {
+				"id": "minecraft:copper_ingot"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "24D9A8A24B562CDF"
+		"dependencies": ["4B3115CBD6A8DE17"]
+		"x": 6.0
+		"y": -4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:copper_ingot"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "4CA0BEEE3DA8444F"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:redstone"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "7149659140DE2A46"
+		}]
+		"rewards": [{
+			"id": "7A836E312F46C5EF"
+			"type": "item"
+			"count": 24
+			"item": {
+				"id": "minecraft:coal"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "182874CEC2B085B0"
+		"dependencies": ["24D9A8A24B562CDF"]
+		"x": 8.0
+		"y": -4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "mekanism:basic_control_circuit"
+				"count": 1
+			}
+			"count": 2
+			"consume_items": false
+			"id": "622B0F9742148341"
+		}]
+		"rewards": [{
+			"id": "514C891DBD3701B9"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "mekanism:ingot_steel"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "15ACCA14826601CA"
+		"dependencies": ["182874CEC2B085B0"]
+		"x": 10.0
+		"y": -4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "mekanism:basic_energy_cube"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": false
+			"id": "1A8EEEB0EDABC891"
+		}]
+		"rewards": [{
+			"id": "4C99C8221E760877"
+			"type": "item"
+			"count": 16
+			"item": {
+				"id": "minecraft:experience_bottle"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "6503F2EEBC8803CE"
+		"dependencies": ["15ACCA14826601CA"]
+		"x": 12.0
+		"y": -4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:clock"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": true
+			"id": "2017812E205ACBB6"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:comparator"
+				"count": 1
+			}
+			"count": 4
+			"consume_items": true
+			"id": "4089210CFCC233EE"
+		}]
+		"rewards": [{
+			"id": "1A4BDD02EDEE363B"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "minecraft:gold_ingot"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "032E9732A079FD37"
+		"dependencies": ["16095A37207C7C65"]
+		"x": 4.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:lapis_lazuli"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "2C62A3F1E534A2C6"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:amethyst_shard"
+				"count": 1
+			}
+			"count": 8
+			"consume_items": true
+			"id": "06D384DE29F34065"
+		}]
+		"rewards": [{
+			"id": "3CE965EB38FEEFFE"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "ars_nouveau:source_gem"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "6C13971C0E4037FB"
+		"dependencies": ["032E9732A079FD37"]
+		"x": 6.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "ars_nouveau:novice_spell_book"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": false
+			"id": "76BC72F224387A49"
+		}]
+		"rewards": [{
+			"id": "69AA9A45BF122346"
+			"type": "item"
+			"count": 24
+			"item": {
+				"id": "minecraft:lapis_lazuli"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "375B879E5704EE79"
+		"dependencies": ["6C13971C0E4037FB"]
+		"x": 8.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "ars_nouveau:source_jar"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": false
+			"id": "2D2BC769D0D8CA2B"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "ars_nouveau:source_gem"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": false
+			"id": "6F2EAD8FC80990FE"
+		}]
+		"rewards": [{
+			"id": "5089B5129F5497F4"
+			"type": "item"
+			"count": 12
+			"item": {
+				"id": "minecraft:experience_bottle"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "24CCDB13444C4EB6"
+		"dependencies": ["375B879E5704EE79"]
+		"x": 10.0
+		"y": 0.0
+		"tasks": [{
+			"type": "kill"
+			"entity": "minecraft:blaze"
+			"value": 6
+			"id": "7C31880E025A3481"
+		}]
+		"rewards": [{
+			"id": "4F0966E5703F0AA0"
+			"type": "item"
+			"count": 2
+			"item": {
+				"id": "minecraft:golden_apple"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "768B1B21D4093BD2"
+		"dependencies": ["24CCDB13444C4EB6"]
+		"x": 12.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "ars_nouveau:enchanting_apparatus"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": false
+			"id": "41F0433964959DFF"
+		}]
+		"rewards": [{
+			"id": "75834321F503936A"
+			"type": "item"
+			"count": 24
+			"item": {
+				"id": "minecraft:experience_bottle"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "7F7533EF2CC26772"
+		"dependencies": ["16095A37207C7C65"]
+		"x": 4.0
+		"y": 4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:compass"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": false
+			"id": "7316CB7797437117"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:oak_boat"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": false
+			"id": "4139FEC7E4A59610"
+		}]
+		"rewards": [{
+			"id": "3BEE84EF482B7CDA"
+			"type": "item"
+			"count": 64
+			"item": {
+				"id": "minecraft:torch"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "513F7C25036414DA"
+		"dependencies": ["7F7533EF2CC26772"]
+		"x": 6.0
+		"y": 4.0
+		"tasks": [{
+			"type": "kill"
+			"entity": "minecraft:zombie"
+			"value": 12
+			"id": "4E7CB137B8138E0C"
+		}, {
+			"type": "kill"
+			"entity": "minecraft:skeleton"
+			"value": 8
+			"id": "4FFD5BCA56B976A2"
+		}]
+		"rewards": [{
+			"id": "4C0D2AE3DFA159B1"
+			"type": "item"
+			"count": 16
+			"item": {
+				"id": "minecraft:iron_ingot"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "2AE7AD6011BF86BF"
+		"dependencies": ["513F7C25036414DA"]
+		"x": 8.0
+		"y": 4.0
+		"tasks": [{
+			"type": "dimension"
+			"dimension": "minecraft:the_nether"
+			"id": "3CA4ED5754F49C87"
+		}]
+		"rewards": [{
+			"id": "29221489ABDD679C"
+			"type": "item"
+			"count": 4
+			"item": {
+				"id": "minecraft:ender_pearl"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "271A671CBC88AEAE"
+		"dependencies": ["2AE7AD6011BF86BF"]
+		"x": 10.0
+		"y": 4.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:quartz"
+				"count": 1
+			}
+			"count": 32
+			"consume_items": true
+			"id": "4A48392B78DEE721"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:glowstone_dust"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "190C23AB66550968"
+		}]
+		"rewards": [{
+			"id": "626244420E62DA81"
+			"type": "item"
+			"count": 2
+			"item": {
+				"id": "minecraft:diamond"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "38348CBB778F4EBD"
+		"dependencies": ["271A671CBC88AEAE"]
+		"x": 12.0
+		"y": 4.0
+		"tasks": [{
+			"type": "kill"
+			"entity": "minecraft:stray"
+			"value": 4
+			"id": "6EFACF3E3F9C14C4"
+		}]
+		"rewards": [{
+			"id": "70A71DE15DB1305D"
+			"type": "item"
+			"count": 1
+			"item": {
+				"id": "minecraft:saddle"
+				"count": 1
+			}
+		}, {
+			"id": "764D1FB0BDB9BF25"
+			"type": "item"
+			"count": 16
+			"item": {
+				"id": "minecraft:experience_bottle"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "77D4971CDAEBF583"
+		"dependencies": ["6503F2EEBC8803CE", "768B1B21D4093BD2", "38348CBB778F4EBD"]
+		"x": 15.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:redstone_lamp"
+				"count": 1
+			}
+			"count": 8
+			"consume_items": true
+			"id": "35C7B836181790B2"
+		}]
+		"rewards": [{
+			"id": "5E5BBAD82225F03B"
+			"type": "item"
+			"count": 12
+			"item": {
+				"id": "minecraft:emerald"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "0C42396B47E5BA90"
+		"dependencies": ["77D4971CDAEBF583"]
+		"x": 17.0
+		"y": 0.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:cake"
+				"count": 1
+			}
+			"count": 1
+			"consume_items": true
+			"id": "6872146EA32B4EDA"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:firework_rocket"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "2B6CDFEADAB45BCE"
+		}]
+		"rewards": [{
+			"id": "2BB53950E9101210"
+			"type": "item"
+			"count": 24
+			"item": {
+				"id": "minecraft:experience_bottle"
+				"count": 1
+			}
+		}, {
+			"id": "110C5946810BAE4A"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "minecraft:honey_block"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "436BD18A0B5D3955"
+		"dependencies": ["0C42396B47E5BA90"]
+		"x": 19.0
+		"y": 0.0
+		"tasks": [{
+			"type": "checkmark"
+			"id": "71A19D508D576AF5"
+		}]
+		"rewards": [{
+			"id": "4DBA0B64AB0BE686"
+			"type": "item"
+			"count": 4
+			"item": {
+				"id": "minecraft:diamond"
+				"count": 1
+			}
+		}, {
+			"id": "05B018F9365A81E4"
+			"type": "item"
+			"count": 1
+			"item": {
+				"id": "minecraft:ender_chest"
+				"count": 1
+			}
+		}, {
+			"id": "7C49031F764BBF31"
+			"type": "item"
+			"count": 1
+			"item": {
+				"id": "minecraft:paper"
+				"count": 1
+				"components": {
+					"minecraft:custom_name": "{\"text\": \"Eldoria · Хранитель первой полуночи · 2027\", \"color\": \"aqua\", \"italic\": false}"
+					"minecraft:custom_data": {
+						"eldoria_winter_2027": true
+					}
+				}
+			}
+		}]
+		"can_repeat": false
+		"shape": "hexagon"
+		"size": 1.5
+	}, {
+		"id": "7D0391BE76514C8D"
+		"dependencies": ["16095A37207C7C65"]
+		"x": 4.0
+		"y": -7.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:lantern"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "0C36DBF13DE99D27"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:spruce_sapling"
+				"count": 1
+			}
+			"count": 8
+			"consume_items": true
+			"id": "67B79B94B4E25F27"
+		}]
+		"rewards": [{
+			"id": "33885D91FC6F7BD7"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "minecraft:emerald"
+				"count": 1
+			}
+		}, {
+			"id": "48D0F986CC35B6C7"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "minecraft:flower_pot"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}, {
+		"id": "283B281C62807266"
+		"dependencies": ["513F7C25036414DA"]
+		"x": 8.0
+		"y": 7.0
+		"tasks": [{
+			"type": "item"
+			"item": {
+				"id": "minecraft:rotten_flesh"
+				"count": 1
+			}
+			"count": 32
+			"consume_items": true
+			"id": "79DC8F8F166C8C94"
+		}, {
+			"type": "item"
+			"item": {
+				"id": "minecraft:bone"
+				"count": 1
+			}
+			"count": 16
+			"consume_items": true
+			"id": "79AD206863F65D75"
+		}]
+		"rewards": [{
+			"id": "5913177E2058A43A"
+			"type": "item"
+			"count": 8
+			"item": {
+				"id": "minecraft:emerald"
+				"count": 1
+			}
+		}, {
+			"id": "452EE73A21BB3E91"
+			"type": "item"
+			"count": 32
+			"item": {
+				"id": "minecraft:bone_meal"
+				"count": 1
+			}
+		}]
+		"can_repeat": false
+	}]
+	"quest_links": []
+	"images": []
+	"default_hide_dependency_lines": false
+}

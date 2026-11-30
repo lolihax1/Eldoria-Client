@@ -11,12 +11,9 @@
 		{
 			id: "450E1EE832C04E76"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "65F9B76CFE41DF41"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ars_nouveau:source_gem" }
 				type: "item"
 			}]
 			tasks: [{
@@ -32,12 +29,9 @@
 			dependencies: ["450E1EE832C04E76"]
 			id: "01B6EF4A576627C0"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "5C91F316656F7DBD"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:experience_bottle" }
 				type: "item"
 			}]
 			tasks: [{
@@ -56,12 +50,9 @@
 			]
 			id: "4A55A34986A529B7"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "53F3A98E5329743B"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "mekanism:alloy_infused" }
 				type: "item"
 			}]
 			tasks: [{
@@ -77,12 +68,9 @@
 			dependencies: ["65605B3435817B5B"]
 			id: "3BE865F4E9780ABB"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "535D6626C2BCD5F8"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:obsidian" }
 				type: "item"
 			}]
 			tasks: [{
@@ -98,12 +86,9 @@
 			dependencies: ["01B6EF4A576627C0"]
 			id: "6661473579CC99D9"
 			rewards: [{
-				count: 4
+				count: 32
 				id: "2DA3B19B7BA1066A"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:lapis_lazuli" }
 				type: "item"
 			}]
 			tasks: [{
@@ -119,12 +104,9 @@
 			dependencies: ["3BE865F4E9780ABB"]
 			id: "6DD38200AECD1789"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "0B4D2097C325DE6B"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:ender_pearl" }
 				type: "item"
 			}]
 			tasks: [{

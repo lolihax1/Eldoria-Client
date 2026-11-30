@@ -12,12 +12,9 @@
 			dependencies: ["242B6F4167503F2C"]
 			id: "65D9D6C5C7C2D5C2"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "08DB7B2BB2DE310D"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "mekanism:ingot_steel" }
 				type: "item"
 			}]
 			tasks: [{
@@ -33,12 +30,9 @@
 			dependencies: ["65D9D6C5C7C2D5C2"]
 			id: "0D45F5FD462B8C70"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "79E8257A3772EFFD"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:gold_ingot" }
 				type: "item"
 			}]
 			tasks: [{
@@ -54,12 +48,9 @@
 			dependencies: ["0D45F5FD462B8C70"]
 			id: "55AF050C759283DB"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "35EB54034D6F4217"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "mekanism:ingot_osmium" }
 				type: "item"
 			}]
 			tasks: [{
@@ -75,12 +66,9 @@
 			dependencies: ["55AF050C759283DB"]
 			id: "47A00F7628345321"
 			rewards: [{
-				count: 4
+				count: 24
 				id: "0EC69550D7340857"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:raw_iron" }
 				type: "item"
 			}]
 			tasks: [{
@@ -96,12 +84,9 @@
 			dependencies: ["55AF050C759283DB"]
 			id: "74548FD41212C3FA"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "6A7C786E44D60D2A"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "mekanism:advanced_universal_cable" }
 				type: "item"
 			}]
 			tasks: [{
@@ -116,12 +101,9 @@
 		{
 			id: "65605B3435817B5B"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "3AFD63ECE3E6C26A"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:diamond" }
 				type: "item"
 			}]
 			tasks: [{

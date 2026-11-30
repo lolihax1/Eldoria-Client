@@ -77,4 +77,50 @@
 	quest.6EA83A975657A550.title: "Единая сеть"
 	quest.74548FD41212C3FA.quest_desc: ["Буфер энергии помогает переживать перерывы генерации и поддерживать компактную фабрику."]
 	quest.74548FD41212C3FA.title: "Запас на ночь"
+
+	chapter.6103298909B0E094.title: "New Year Story · The Polar Beacon Blackout"
+	quest.54463B8A30902630.title: "A Letter from the Polar Workshop"
+	quest.54463B8A30902630.quest_desc: ["The Polar Beacon has gone dark. Engineers, mages and couriers take three parallel routes to one finale. A one-time story with no timer. Mark the letter as read."]
+	quest.16095A37207C7C65.title: "Snow for the Cooling System"
+	quest.16095A37207C7C65.quest_desc: ["Submit 16 snow blocks for cooling. Gather snow in survival: spawn is protected. Delivery tasks consume items through the submit button."]
+	quest.4B3115CBD6A8DE17.title: "A New Workshop Frame"
+	quest.4B3115CBD6A8DE17.quest_desc: ["Submit 32 spruce logs to the builders. Grow your own grove instead of dismantling spawn."]
+	quest.24D9A8A24B562CDF.title: "Wiring the Beacon"
+	quest.24D9A8A24B562CDF.quest_desc: ["Submit 16 copper ingots and 16 redstone dust to the electricians."]
+	quest.182874CEC2B085B0.title: "The Festive Machine Brain"
+	quest.182874CEC2B085B0.quest_desc: ["Have two Mekanism basic control circuits ready. The circuits stay with you."]
+	quest.15ACCA14826601CA.title: "A Battery until Midnight"
+	quest.15ACCA14826601CA.quest_desc: ["Have a Basic Energy Cube ready. It stays with you; this task does not check its charge."]
+	quest.6503F2EEBC8803CE.title: "Synchronising the Clock"
+	quest.6503F2EEBC8803CE.quest_desc: ["Submit a clock and four comparators to synchronise the festive mechanism."]
+	quest.032E9732A079FD37.title: "Aurora Shards"
+	quest.032E9732A079FD37.quest_desc: ["Submit 16 lapis lazuli and eight amethyst shards for the beacon lens."]
+	quest.6C13971C0E4037FB.title: "The Winter Mage Apprentice"
+	quest.6C13971C0E4037FB.quest_desc: ["Have an Ars Nouveau Novice Spell Book ready. Learn useful glyphs for the expedition. The book is not consumed."]
+	quest.375B879E5704EE79.title: "A Source of Northern Light"
+	quest.375B879E5704EE79.quest_desc: ["Have a Source Jar and 16 Source Gems ready. They are not consumed; stored Source is not checked."]
+	quest.24CCDB13444C4EB6.title: "Warmth from Another World"
+	quest.24CCDB13444C4EB6.quest_desc: ["Defeat six blazes after unlocking this task. Bring shelter supplies and fire protection."]
+	quest.768B1B21D4093BD2.title: "The Aurora Altar"
+	quest.768B1B21D4093BD2.quest_desc: ["Have an Enchanting Apparatus ready. Actual rituals also need an Arcane Core, pedestals and Source. The apparatus stays with you."]
+	quest.7F7533EF2CC26772.title: "Courier Equipment"
+	quest.7F7533EF2CC26772.quest_desc: ["Have a compass and an oak boat ready for your expedition. Neither is consumed."]
+	quest.513F7C25036414DA.title: "A Safe Night Route"
+	quest.513F7C25036414DA.quest_desc: ["Clear the night route: defeat 12 zombies and eight skeletons after unlocking this task."]
+	quest.2AE7AD6011BF86BF.title: "An Expedition for Warm Light"
+	quest.2AE7AD6011BF86BF.quest_desc: ["Visit the Nether after unlocking this task. Mark your portal and leave valuables at home."]
+	quest.271A671CBC88AEAE.title: "Light for the Village"
+	quest.271A671CBC88AEAE.quest_desc: ["Submit 32 Nether Quartz and 16 Glowstone Dust for the festive lights."]
+	quest.38348CBB778F4EBD.title: "Guardians of the Winter Road"
+	quest.38348CBB778F4EBD.quest_desc: ["Find a cold biome and defeat four strays after unlocking this task. Bring a shield and light."]
+	quest.77D4971CDAEBF583.title: "Restarting the Polar Beacon"
+	quest.77D4971CDAEBF583.quest_desc: ["All three teams are ready. Submit eight Redstone Lamps for the beacon. This is a story delivery, not automatic detection of a built structure."]
+	quest.0C42396B47E5BA90.title: "The Celebration We Built"
+	quest.0C42396B47E5BA90.quest_desc: ["Submit a cake and 16 Firework Rockets for the celebration. Firework stars are optional."]
+	quest.436BD18A0B5D3955.title: "Keeper of the First Midnight"
+	quest.436BD18A0B5D3955.quest_desc: ["The beacon shines again. Read the ending and claim the Keeper of the First Midnight keepsake. A one-time reward with no combat bonuses."]
+	quest.7D0391BE76514C8D.title: "Lights for the Neighbours"
+	quest.7D0391BE76514C8D.quest_desc: ["Optional order: submit 16 lanterns and eight spruce saplings for the neighbours courtyard."]
+	quest.283B281C62807266.title: "Nothing Goes to Waste"
+	quest.283B281C62807266.quest_desc: ["Optional order: submit 32 rotten flesh and 16 bones after your night patrols. Even leftovers can be useful."]
 }

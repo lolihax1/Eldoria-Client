@@ -12,12 +12,9 @@
 			dependencies: ["55AF050C759283DB"]
 			id: "1A4620B9B4790CD3"
 			rewards: [{
-				count: 4
+				count: 32
 				id: "378DEEC1D2F547C4"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:redstone" }
 				type: "item"
 			}]
 			tasks: [{
@@ -33,12 +30,9 @@
 			dependencies: ["1A4620B9B4790CD3"]
 			id: "3FA6495C24497406"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "66E989A910C32145"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ae2:silicon" }
 				type: "item"
 			}]
 			tasks: [{
@@ -54,12 +48,9 @@
 			dependencies: ["3FA6495C24497406"]
 			id: "202AC2997D6AA990"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "7517E361F14EDAD2"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
 				type: "item"
 			}]
 			tasks: [{
@@ -78,12 +69,9 @@
 			]
 			id: "0C752426B15EC075"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "4FFDBFF165A96BA5"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ae2:fluix_crystal" }
 				type: "item"
 			}]
 			tasks: [{
@@ -99,12 +87,9 @@
 			dependencies: ["0C752426B15EC075"]
 			id: "6EA83A975657A550"
 			rewards: [{
-				count: 4
+				count: 1
 				id: "11266203C4BCCB15"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ae2:cell_component_4k" }
 				type: "item"
 			}]
 			tasks: [{
@@ -119,12 +104,9 @@
 		{
 			id: "1ECF8BD1F3B8B5E9"
 			rewards: [{
-				count: 4
+				count: 16
 				id: "660CC87C701C670C"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ae2:blank_pattern" }
 				type: "item"
 			}]
 			tasks: [{

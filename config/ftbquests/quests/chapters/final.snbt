@@ -12,12 +12,9 @@
 			dependencies: ["650E077F4DC2BF2D"]
 			id: "1E6CD5DCE42FF0B5"
 			rewards: [{
-				count: 4
+				count: 24
 				id: "0FB4D646B0E555D6"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:experience_bottle" }
 				type: "item"
 			}]
 			tasks: [{
@@ -32,12 +29,9 @@
 		{
 			id: "1EC1F4B1F2A431B1"
 			rewards: [{
-				count: 4
+				count: 8
 				id: "6F6EF9DF08BD8148"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:diamond" }
 				type: "item"
 			}]
 			tasks: [{
@@ -54,10 +48,7 @@
 			rewards: [{
 				count: 4
 				id: "3F68D4BB04961384"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:netherite_scrap" }
 				type: "item"
 			}]
 			tasks: [{
@@ -73,12 +64,9 @@
 			dependencies: ["6661473579CC99D9"]
 			id: "35F33346C41BFF88"
 			rewards: [{
-				count: 4
+				count: 1
 				id: "62C92D3089AEE744"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:totem_of_undying" }
 				type: "item"
 			}]
 			tasks: [{
@@ -94,12 +82,9 @@
 			dependencies: ["1ECF8BD1F3B8B5E9"]
 			id: "61933D3774170C68"
 			rewards: [{
-				count: 4
+				count: 32
 				id: "0EDBE8CFC1F85EFB"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "ae2:blank_pattern" }
 				type: "item"
 			}]
 			tasks: [{
@@ -119,12 +104,9 @@
 			]
 			id: "3CB968A982080BE1"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "45EC9931E06CD50B"
-				item: {
-					count: 1
-					id: "minecraft:cooked_beef"
-				}
+				item: { count: 1, id: "minecraft:shulker_box" }
 				type: "item"
 			}]
 			tasks: [{
